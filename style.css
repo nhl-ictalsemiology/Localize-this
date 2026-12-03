@@ -1,0 +1,61 @@
+[hidden] { display: none !important; }
+
+body {
+  font-family: -apple-system, sans-serif;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f5f5f0;
+  color: #222;
+  line-height: 1.5;
+}
+h1 { color: #2a5d8f; }
+.score { font-size: 1.3em; }
+.badges { font-size: 1.1em; }
+.petit { color: #777; font-size: 0.9em; }
+
+ul { list-style: none; padding: 0; }
+li {
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  padding: 16px;
+  cursor: pointer;
+}
+li .etat { float: right; color: #777; }
+li.valide { border-left: 6px solid #3a9d5d; }
+
+button, .bouton {
+  display: inline-block;
+  font-size: 1em;
+  padding: 12px 18px;
+  margin: 6px 6px 6px 0;
+  border: none;
+  border-radius: 10px;
+  background: #dde6ef;
+  color: #222;
+  cursor: pointer;
+}
+button.gros { background: #2a5d8f; color: white; width: 100%; }
+button.choix { display: block; width: 100%; text-align: left; background: white; }
+button.bon { background: #c8ecd3; }
+button.faux { background: #f6cccc; }
+details { background: white; border-radius: 12px; padding: 12px; }
+.reponse { background: white; border-radius: 12px; padding: 16px; }
+
+/* Mise en forme des contenus importés (tableaux, images, encadrés) */
+#liste-modules h3 { margin: 20px 0 8px; color: #2a5d8f; }
+.question { font-size: 1.2em; }
+img, svg { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; margin: 10px 0; display: block; overflow-x: auto; }
+th, td { border: 1px solid #ddd; padding: 6px; text-align: left; vertical-align: top; }
+th { background: #eef2f6; }
+.tag { font-size: 0.8em; padding: 1px 6px; border-radius: 6px; background: #eee; }
+.tag.CON { background: #dbe8f7; } .tag.IPSI { background: #f7e6d0; } .tag.D { background: #e5dbf3; }
+.note, .box, .warn, .okb, .ok { background: #fff8e1; border-radius: 8px; padding: 10px; margin: 10px 0; }
+.box.ok, .okb { background: #e6f4ea; }
+.video .row { margin: 4px 0; }
+.ts { font-weight: bold; color: #2a5d8f; margin-right: 6px; }
+.src { font-size: 0.85em; color: #777; }
+.figs, .pair { display: flex; flex-wrap: wrap; gap: 10px; }
+.fig, figure { flex: 1 1 200px; margin: 0; font-size: 0.9em; }

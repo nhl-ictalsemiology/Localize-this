@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon apprentissage</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icone-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Apprentissage">
+  <meta name="theme-color" content="#2a5d8f">
+</head>
+<body>
+  <!-- Écran 1 : l'accueil -->
+  <main id="accueil">
+    <h1>Mon apprentissage</h1>
+    <p class="score">Points : <strong id="points">0</strong></p>
+    <p id="badges" class="badges"></p>
+
+    <button id="btn-revision" class="gros">Réviser mes erreurs (<span id="nb-revision">0</span>)</button>
+
+    <h2>Modules</h2>
+    <ul id="liste-modules"></ul>
+
+    <h2>Sauvegarde</h2>
+    <button id="btn-export">Exporter ma progression</button>
+    <label class="bouton">Importer
+      <input type="file" id="fichier-import" accept=".json" hidden>
+    </label>
+  </main>
+
+  <!-- Écran 2 : le quiz (caché au départ) -->
+  <main id="quiz" hidden>
+    <button id="btn-retour">← Retour</button>
+    <p id="progression" class="petit"></p>
+    <details id="cas"><summary>Le cas (texte, images, schéma)</summary><div id="cas-texte"></div></details>
+    <h2 id="question" class="question"></h2>
+    <div id="zone-reponse"></div>
+    <p id="retour-reponse"></p>
+    <button id="btn-suivant" class="gros" hidden>Suivant</button>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
